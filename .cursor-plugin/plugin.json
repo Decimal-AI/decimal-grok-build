@@ -1,0 +1,21 @@
+{
+  "name": "decimal-cloud",
+  "displayName": "Decimal",
+  "version": "1.0.0",
+  "description": "Bring Decimal support tickets and workspace knowledge into Cursor Cloud Agents to investigate customer issues from your coding workflow.",
+  "author": {
+    "name": "Decimal"
+  },
+  "publisher": "Decimal",
+  "homepage": "https://www.decimal.app/",
+  "license": "MIT",
+  "logo": "assets/decimal-app-icon.png",
+  "keywords": [
+    "customer-support",
+    "tickets",
+    "knowledge-base",
+    "mcp",
+    "cloud-agents"
+  ],
+  "repository": "https://github.com/Decimal-AI/decimal-grok-build"
+}
