@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "decimal": {
+      "url": "https://api.getdecimal.ai/mcp"
+    }
+  }
+}
